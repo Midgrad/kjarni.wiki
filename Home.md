@@ -1,1 +1,1 @@
-Home
+[Telemetry parameters](https://github.com/Midgrad/kjarni/wiki/Telemetry-parameters)
