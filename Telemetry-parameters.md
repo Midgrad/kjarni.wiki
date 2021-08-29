@@ -12,9 +12,10 @@
 | type               |          |  string |           | vehicle type id string |
 | state              |          |  string |           | current state string |
 | mode               |          |  string |           | current mode string |
-| modes              |         |[string] |           | list of available modes |
+| modes              |          |[string] |           | list of available modes |
 | pitch              | degrees  |  float  |-180 - 180 | pitch angle obtained by INS or AHRS |
 | roll               | degrees  |  float  |-180 - 180 | roll angle obtained by INS or AHRS | 
+| yaw                | degrees  |  float  |-180 - 180 | yaw angle obtained by INS or AHRS | 
 | heading            | degrees  |  float  |  0 - 360  | true heading angle obtained by compas or INS | 
 | course             | degrees  |  float  |  0 - 360  | course angle over ground obtained by SNS or INS |
 | latitude           | degrees  |  double | -90 - 90  | WGS-84 latitude obtained by SNS or INS |
