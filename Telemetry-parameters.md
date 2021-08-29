@@ -22,10 +22,10 @@
 | gs                 |   m/s    |  float  |           | ground speed obtained by SNS or INS |
 | ias                |   m/s    |  float  |           | indicated air speed obtained by pitot |
 | tas                |   m/s    |  float  |           | true air speed obtained by pitot |
-| ?satelliteAltitude |    m     |  float  |           | altitude over main sea level obtained by SNS |
-| ?relativeHeight    |    m     |  float  |           | height over home point obtained by barometer |
 | climb              |   m/s    |  float  |           | vertical speed obtained by barometer |
-| ?elevation         |    m     |  float  |           | true altitude above terrain obtained by radalt or lidar |
+| altitudeAmsl       |    m     |  float  |           | altitude over main sea level obtained by SNS |
+| altitudeRelative   |    m     |  float  |           | height over home point obtained by barometer |
+| altitudeTerrain    |    m     |  float  |           | true altitude above terrain obtained by radalt or lidar |
 | wp                 |          |  int    |           | current waypoint index |
 | wpDistance         |    m     |  float  |           | distance to the current waypoint |
 | homeDistance       |    m     |  float  |           | distance to the home point |
